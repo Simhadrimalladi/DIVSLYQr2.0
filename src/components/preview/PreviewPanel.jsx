@@ -59,10 +59,10 @@ export default function PreviewPanel() {
       </div>
 
       {/* Dropdowns */}
-      <div className="flex items-center gap-3 mb-6">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mb-6">
         {/* Format Dropdown */}
         <DropdownMenu.Root>
-          <DropdownMenu.Trigger className="flex-1 bg-white border border-slate-200 rounded-xl px-4 py-2.5 flex items-center justify-between text-sm font-semibold text-slate-800 outline-none hover:border-slate-300">
+          <DropdownMenu.Trigger className="w-full sm:flex-1 bg-white border border-slate-200 rounded-xl px-4 py-2.5 flex items-center justify-between text-sm font-semibold text-slate-800 outline-none hover:border-slate-300">
             PNG
             <ChevronDown size={16} className="text-slate-500" />
           </DropdownMenu.Trigger>
@@ -77,7 +77,7 @@ export default function PreviewPanel() {
 
         {/* Size Dropdown */}
         <DropdownMenu.Root>
-          <DropdownMenu.Trigger className="flex-1 bg-white border border-slate-200 rounded-xl px-4 py-2.5 flex items-center justify-between text-sm font-semibold text-slate-800 outline-none hover:border-slate-300">
+          <DropdownMenu.Trigger className="w-full sm:flex-1 bg-white border border-slate-200 rounded-xl px-4 py-2.5 flex items-center justify-between text-sm font-semibold text-slate-800 outline-none hover:border-slate-300">
             1024px
             <ChevronDown size={16} className="text-slate-500" />
           </DropdownMenu.Trigger>

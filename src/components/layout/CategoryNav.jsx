@@ -15,8 +15,8 @@ export default function CategoryNav() {
   const { selectedCategory, setCategory } = useQRStore();
 
   return (
-    <div className="relative w-full overflow-hidden flex items-center bg-[#f9f5f1] p-2 rounded-2xl border border-white/50">
-      <div className="flex items-center gap-4 justify-around w-full">
+    <div className="relative w-full overflow-hidden bg-[#f9f5f1] p-2 rounded-2xl border border-white/50">
+      <div className="flex flex-wrap items-center gap-2 justify-center w-full">
         {categories.map((cat) => {
           const Icon = cat.icon;
           const isActive = selectedCategory === cat.id;
@@ -26,14 +26,14 @@ export default function CategoryNav() {
               key={cat.id}
               onClick={() => setCategory(cat.id)}
               className={cn(
-                "flex flex-col items-center justify-center gap-1.5 flex-1 py-3 rounded-xl transition-all border cursor-pointer",
+                "flex min-w-[90px] flex-1 basis-[110px] flex-col items-center justify-center gap-1.5 py-3 rounded-xl transition-all border cursor-pointer",
                 isActive 
                   ? "border-[#e85c41] text-[#e85c41] bg-white shadow-sm" 
                   : "text-slate-700 hover:bg-white/50 border-transparent hover:text-black"
               )}
             >
-              <Icon size={22} strokeWidth={1.5} />
-              <span className="text-[12px] font-semibold">{cat.label}</span>
+              <Icon size={20} strokeWidth={1.5} />
+              <span className="text-[11px] font-semibold leading-4 text-center">{cat.label}</span>
             </button>
           );
         })}
